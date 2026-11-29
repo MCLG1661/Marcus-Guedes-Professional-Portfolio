@@ -20,9 +20,11 @@ A professional portfolio connecting project management, operations, commercial s
 
 ## 🌐 Live Portfolio
 
-O portfólio completo está disponível online:
+O site apresenta meu perfil profissional, experiência, formação, competências e contatos.
 
-### 👉 [Acessar Marcus Guedes — Professional Portfolio](https://portfolio-update-buddy.lovable.app/)
+### 👉 [Acessar meu perfil profissional online](https://portfolio-update-buddy.lovable.app/)
+
+Neste README você encontra os projetos em destaque e os estudos de caso em inglês.
 
 ---
 
