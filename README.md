@@ -3,6 +3,7 @@
 > **Project Management · Business Performance · Marketing Intelligence · AI & Automation**
 
 [![Portfolio](https://img.shields.io/badge/🌐_Live_Portfolio-Visit-2ea44f)](https://portfolio-update-buddy.lovable.app/)
+[![Prime Performance](https://img.shields.io/badge/Prime_Performance-Website-005BAA)](https://primeperformancedigital.com.br)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Marcus_Guedes-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marcusguedes/)
 [![GitHub](https://img.shields.io/badge/GitHub-MCLG1661-181717?logo=github&logoColor=white)](https://github.com/MCLG1661)
 
@@ -23,6 +24,10 @@ A professional portfolio connecting project management, operations, commercial s
 O site apresenta meu perfil profissional, experiência, formação, competências e contatos.
 
 ### 👉 [Acessar meu perfil profissional online](https://portfolio-update-buddy.lovable.app/)
+
+### [Prime Performance — Website institucional](https://primeperformancedigital.com.br)
+
+Consultoria B2B em gestão, estratégia, marketing e experiências, apoiada por dados e inteligência artificial.
 
 Neste README você encontra os projetos em destaque e os estudos de caso em inglês.
 
@@ -334,6 +339,8 @@ O portfólio busca demonstrar não apenas conhecimento técnico, mas a capacidad
 💻 [GitHub — MCLG1661](https://github.com/MCLG1661)
 
 🌐 [Professional Portfolio](https://portfolio-update-buddy.lovable.app/)
+
+🌐 [Prime Performance — Website oficial](https://primeperformancedigital.com.br)
 
 ---
 
