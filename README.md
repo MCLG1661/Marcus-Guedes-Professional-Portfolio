@@ -2,10 +2,10 @@
 
 > **Project Management · Business Performance · Marketing Intelligence · AI & Automation**
 
-[![Portfolio](https://img.shields.io/badge/🌐_Live_Portfolio-Visit-2ea44f)](https://portfolio-update-buddy.lovable.app/)
-[![Prime Performance](https://img.shields.io/badge/Prime_Performance-Website-005BAA)](https://primeperformancedigital.com.br)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Marcus_Guedes-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marcusguedes/)
-[![GitHub](https://img.shields.io/badge/GitHub-MCLG1661-181717?logo=github&logoColor=white)](https://github.com/MCLG1661)
+[![Portfolio](docs/badges/badge-6c3005bcd54224e8393b.svg)](https://portfolio-update-buddy.lovable.app/)
+[![Prime Performance](docs/badges/badge-7cae64a14a60f5c75216.svg)](https://primeperformancedigital.com.br)
+[![LinkedIn](docs/badges/badge-7377147fe38b664d6d79.svg)](https://www.linkedin.com/in/marcusguedes/)
+[![GitHub](docs/badges/badge-0d48956a6487ff80e913.svg)](https://github.com/MCLG1661)
 
 Portfólio profissional que reúne minha experiência em **Gestão de Projetos, Operações, Performance e Marketing** com aplicações de **Data Analytics e Inteligência Artificial** voltadas à resolução de problemas de negócio.
 
