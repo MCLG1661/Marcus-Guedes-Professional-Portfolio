@@ -84,11 +84,11 @@ O objetivo não é utilizar tecnologia como fim, mas aplicá-la onde ela possa *
 Evidence-based project summaries covering business challenges, solutions, competencies, documented evidence and limitations.
 
 - [CommunityLab](https://github.com/MCLG1661/CommunityLab/blob/main/BUSINESS_CASE.md)
-- [DealCraft AI](https://github.com/MCLG1661/DealCraft-AI/blob/main/BUSINESS_CASE.md)
-- [Marketing Intelligence AI](https://github.com/MCLG1661/Marketing-Intelligence-AI/blob/main/BUSINESS_CASE.md)
+- DealCraft AI — private case study; contact for details
+- Marketing Intelligence AI — private case study; contact for details
 - [VoeBem Analytics AI](https://github.com/MCLG1661/VoeBem-Analytics-AI/blob/main/BUSINESS_CASE.md)
-- [Operations Analytics](https://github.com/MCLG1661/Operacao-Labora-Ambipar/blob/main/BUSINESS_CASE.md)
-- [ARI Flow](https://github.com/MCLG1661/ARI-Flow/blob/main/BUSINESS_CASE.md)
+- Operations Analytics — private case study; contact for details
+- ARI Flow — private case study; contact for details
 
 ---
 
@@ -108,13 +108,13 @@ Projeto colaborativo de inteligência de comunidades digitais, com extração ra
 
 Sistema de estruturação e validação de oportunidades comerciais B2B e geração controlada de propostas.
 
-[Explorar DealCraft AI](https://github.com/MCLG1661/DealCraft-AI)
+**Código-fonte privado.**
 
 ## Marketing Intelligence AI
 
 Agente de apoio à estratégia de marketing, analytics, conteúdo e inteligência comercial, distinto do dashboard MIA.
 
-[Explorar Marketing Intelligence AI](https://github.com/MCLG1661/Marketing-Intelligence-AI)
+**Código-fonte privado.**
 
 ## VoeBem Analytics AI
 
@@ -134,7 +134,7 @@ O MVP apresenta uma arquitetura estruturada, explorando conceitos de **produto d
 
 `Python` `FastAPI` `Streamlit` `PostgreSQL` `APIs` `Price Intelligence` `AI`
 
-🔗 [Explorar DealMind AI](https://github.com/MCLG1661/Dealmind-AI)
+**Código-fonte privado.**
 
 ---
 
@@ -212,13 +212,13 @@ A solução demonstra como dados operacionais podem ser transformados em **KPIs,
 
 `Python` `Streamlit` `Pandas` `Plotly` `KPIs` `Operations Analytics` `Data Visualization` `Data Privacy`
 
-🔗 [Explorar projeto](https://github.com/MCLG1661/Operacao-Labora-Ambipar) · [Demonstração online](https://operacao-labora-ambipar-7ue494brbdawvj7pd3qqic.streamlit.app/)
+**Código-fonte privado.** · [Demonstração online](https://operacao-labora-ambipar-7ue494brbdawvj7pd3qqic.streamlit.app/)
 
 ---
 
 ## ARI Flow — AI-Powered Email Workflow Automation
 
-Protótipo documentado de triagem e atendimento por e-mail com Make, Gemini, Gmail e grounding documental. Roteamento de mensagens fora do escopo para tratamento humano. [Repositório](https://github.com/MCLG1661/ARI-Flow) · [Pre-release v0.1.0](https://github.com/MCLG1661/ARI-Flow/releases/tag/v0.1.0).
+Protótipo documentado de triagem e atendimento por e-mail com Make, Gemini, Gmail e grounding documental. Roteamento de mensagens fora do escopo para tratamento humano. **Código-fonte privado.** Pre-release v0.1.0.
 
 ## HealthGuardian AI — Healthcare AI & NLP Lab
 
